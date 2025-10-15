@@ -1,0 +1,63 @@
+📄 Resume
+
+Name: Rahul Sharma
+Email: rahul.sharma123@example.com
+Phone: +91 98765 43210
+Address: 24, Green Park Road, Hyderabad, Telangana, India
+Date of Birth: 15 August 1998
+LinkedIn: linkedin.com/in/rahulsharma
+GitHub: github.com/rahulsharma98
+
+--------------------------------------------
+🎯 Career Objective:
+Motivated and detail-oriented Computer Science graduate seeking an entry-level position in software development to apply programming knowledge and problem-solving skills for organizational growth.
+
+--------------------------------------------
+🎓 Education:
+- B.Tech in Computer Science — Hyderabad Institute of Technology
+  Aug 2016 – May 2020
+  CGPA: 8.2/10
+
+- Intermediate (MPC) — Sri Chaitanya Junior College
+  Jun 2014 – Mar 2016
+  Percentage: 92%
+
+- SSC (10th Class) — Little Flower High School
+  Apr 2014
+  GPA: 9.4/10
+
+--------------------------------------------
+💻 Technical Skills:
+- Programming Languages: Python, C, Java
+- Web Technologies: HTML, CSS, JavaScript
+- Database: MySQL, SQLite
+- Tools: Git, VS Code, Jupyter Notebook
+
+--------------------------------------------
+🧩 Projects:
+- Library Management System
+  Built using Python and MySQL to manage books, issue records, and members efficiently.
+
+- Student Result Analysis Tool
+  Developed a web-based dashboard to visualize and analyze academic performance using Python (Flask) and Chart.js.
+
+--------------------------------------------
+🏆 Achievements:
+- Participated in Hackathon 2020 (Top 10 Finalist)
+- Received “Best Project Award” in final year
+
+--------------------------------------------
+🗣 Languages Known:
+- English
+- Hindi
+- Telugu
+
+--------------------------------------------
+📌 Declaration:
+I hereby declare that all the details given above are true to the best of my knowledge and belief.
+
+Date: 15 Oct 2025
+Place: Hyderabad
+
+Signature:
+Rahul Sharma
